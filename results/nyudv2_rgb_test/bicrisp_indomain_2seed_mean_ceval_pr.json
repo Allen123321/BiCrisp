@@ -1,0 +1,606 @@
+{
+  "benchmark": "NYUDv2-RGB test set (654 images, RGB only)",
+  "maxDist": 0.011,
+  "model": "BiCrisp (Ours, In-Domain, 2-seed mean)",
+  "protocol": "CEval (raw, no NMS / no thinning)",
+  "num_thresholds": 99,
+  "curve_peak_f1": 0.832042,
+  "curve_peak_threshold": 0.77,
+  "notes": "Pointwise two-seed mean PR curve corresponding to Fig. 4(b); official MATLAB 2-seed mean ODS = 83.21%.",
+  "points": [
+    {
+      "threshold": 0.01,
+      "recall": 0.997669,
+      "precision": 0.064812,
+      "f1": 0.121718
+    },
+    {
+      "threshold": 0.02,
+      "recall": 0.995459,
+      "precision": 0.125276,
+      "f1": 0.222544
+    },
+    {
+      "threshold": 0.03,
+      "recall": 0.993855,
+      "precision": 0.184839,
+      "f1": 0.311707
+    },
+    {
+      "threshold": 0.04,
+      "recall": 0.991187,
+      "precision": 0.279466,
+      "f1": 0.436001
+    },
+    {
+      "threshold": 0.05,
+      "recall": 0.989333,
+      "precision": 0.327981,
+      "f1": 0.492642
+    },
+    {
+      "threshold": 0.06,
+      "recall": 0.986743,
+      "precision": 0.377352,
+      "f1": 0.545929
+    },
+    {
+      "threshold": 0.07,
+      "recall": 0.985138,
+      "precision": 0.400617,
+      "f1": 0.5696
+    },
+    {
+      "threshold": 0.08,
+      "recall": 0.982909,
+      "precision": 0.427628,
+      "f1": 0.595971
+    },
+    {
+      "threshold": 0.09,
+      "recall": 0.981495,
+      "precision": 0.442389,
+      "f1": 0.609885
+    },
+    {
+      "threshold": 0.1,
+      "recall": 0.979453,
+      "precision": 0.461236,
+      "f1": 0.627143
+    },
+    {
+      "threshold": 0.11,
+      "recall": 0.977471,
+      "precision": 0.477491,
+      "f1": 0.641575
+    },
+    {
+      "threshold": 0.12,
+      "recall": 0.97617,
+      "precision": 0.48723,
+      "f1": 0.650019
+    },
+    {
+      "threshold": 0.13,
+      "recall": 0.974236,
+      "precision": 0.500665,
+      "f1": 0.661422
+    },
+    {
+      "threshold": 0.14,
+      "recall": 0.97293,
+      "precision": 0.508973,
+      "f1": 0.668324
+    },
+    {
+      "threshold": 0.15,
+      "recall": 0.970983,
+      "precision": 0.520649,
+      "f1": 0.677837
+    },
+    {
+      "threshold": 0.16,
+      "recall": 0.969676,
+      "precision": 0.528022,
+      "f1": 0.683729
+    },
+    {
+      "threshold": 0.17,
+      "recall": 0.96774,
+      "precision": 0.538597,
+      "f1": 0.692039
+    },
+    {
+      "threshold": 0.18,
+      "recall": 0.966438,
+      "precision": 0.545296,
+      "f1": 0.697206
+    },
+    {
+      "threshold": 0.19,
+      "recall": 0.964457,
+      "precision": 0.555006,
+      "f1": 0.704564
+    },
+    {
+      "threshold": 0.2,
+      "recall": 0.963121,
+      "precision": 0.561217,
+      "f1": 0.709187
+    },
+    {
+      "threshold": 0.21,
+      "recall": 0.961121,
+      "precision": 0.57024,
+      "f1": 0.715794
+    },
+    {
+      "threshold": 0.22,
+      "recall": 0.959091,
+      "precision": 0.578973,
+      "f1": 0.722061
+    },
+    {
+      "threshold": 0.23,
+      "recall": 0.957713,
+      "precision": 0.584599,
+      "f1": 0.726024
+    },
+    {
+      "threshold": 0.24,
+      "recall": 0.955714,
+      "precision": 0.592828,
+      "f1": 0.731752
+    },
+    {
+      "threshold": 0.25,
+      "recall": 0.954338,
+      "precision": 0.598175,
+      "f1": 0.735403
+    },
+    {
+      "threshold": 0.26,
+      "recall": 0.952269,
+      "precision": 0.605966,
+      "f1": 0.740636
+    },
+    {
+      "threshold": 0.27,
+      "recall": 0.950901,
+      "precision": 0.611047,
+      "f1": 0.744
+    },
+    {
+      "threshold": 0.28,
+      "recall": 0.948748,
+      "precision": 0.618467,
+      "f1": 0.748805
+    },
+    {
+      "threshold": 0.29,
+      "recall": 0.947318,
+      "precision": 0.623322,
+      "f1": 0.751902
+    },
+    {
+      "threshold": 0.3,
+      "recall": 0.94517,
+      "precision": 0.630451,
+      "f1": 0.756379
+    },
+    {
+      "threshold": 0.31,
+      "recall": 0.942999,
+      "precision": 0.637357,
+      "f1": 0.760622
+    },
+    {
+      "threshold": 0.32,
+      "recall": 0.941519,
+      "precision": 0.641911,
+      "f1": 0.76337
+    },
+    {
+      "threshold": 0.33,
+      "recall": 0.939361,
+      "precision": 0.648588,
+      "f1": 0.767353
+    },
+    {
+      "threshold": 0.34,
+      "recall": 0.937874,
+      "precision": 0.652967,
+      "f1": 0.769908
+    },
+    {
+      "threshold": 0.35,
+      "recall": 0.935684,
+      "precision": 0.659423,
+      "f1": 0.77363
+    },
+    {
+      "threshold": 0.36,
+      "recall": 0.934186,
+      "precision": 0.663627,
+      "f1": 0.775999
+    },
+    {
+      "threshold": 0.37,
+      "recall": 0.931971,
+      "precision": 0.669803,
+      "f1": 0.779432
+    },
+    {
+      "threshold": 0.38,
+      "recall": 0.930477,
+      "precision": 0.673831,
+      "f1": 0.781626
+    },
+    {
+      "threshold": 0.39,
+      "recall": 0.928225,
+      "precision": 0.679736,
+      "f1": 0.78478
+    },
+    {
+      "threshold": 0.4,
+      "recall": 0.926729,
+      "precision": 0.683608,
+      "f1": 0.786816
+    },
+    {
+      "threshold": 0.41,
+      "recall": 0.924478,
+      "precision": 0.689325,
+      "f1": 0.789768
+    },
+    {
+      "threshold": 0.42,
+      "recall": 0.922241,
+      "precision": 0.694898,
+      "f1": 0.792589
+    },
+    {
+      "threshold": 0.43,
+      "recall": 0.920755,
+      "precision": 0.698533,
+      "f1": 0.794395
+    },
+    {
+      "threshold": 0.44,
+      "recall": 0.918517,
+      "precision": 0.703883,
+      "f1": 0.797003
+    },
+    {
+      "threshold": 0.45,
+      "recall": 0.917018,
+      "precision": 0.70738,
+      "f1": 0.798672
+    },
+    {
+      "threshold": 0.46,
+      "recall": 0.914789,
+      "precision": 0.71253,
+      "f1": 0.80109
+    },
+    {
+      "threshold": 0.47,
+      "recall": 0.913285,
+      "precision": 0.715847,
+      "f1": 0.802602
+    },
+    {
+      "threshold": 0.48,
+      "recall": 0.911068,
+      "precision": 0.720775,
+      "f1": 0.804826
+    },
+    {
+      "threshold": 0.49,
+      "recall": 0.909537,
+      "precision": 0.723993,
+      "f1": 0.806227
+    },
+    {
+      "threshold": 0.5,
+      "recall": 0.907304,
+      "precision": 0.728761,
+      "f1": 0.80829
+    },
+    {
+      "threshold": 0.51,
+      "recall": 0.905026,
+      "precision": 0.733418,
+      "f1": 0.810235
+    },
+    {
+      "threshold": 0.52,
+      "recall": 0.90349,
+      "precision": 0.736468,
+      "f1": 0.811474
+    },
+    {
+      "threshold": 0.53,
+      "recall": 0.901185,
+      "precision": 0.741001,
+      "f1": 0.813281
+    },
+    {
+      "threshold": 0.54,
+      "recall": 0.899631,
+      "precision": 0.743934,
+      "f1": 0.814408
+    },
+    {
+      "threshold": 0.55,
+      "recall": 0.897343,
+      "precision": 0.748308,
+      "f1": 0.816077
+    },
+    {
+      "threshold": 0.56,
+      "recall": 0.895789,
+      "precision": 0.75118,
+      "f1": 0.817136
+    },
+    {
+      "threshold": 0.57,
+      "recall": 0.893444,
+      "precision": 0.755397,
+      "f1": 0.818642
+    },
+    {
+      "threshold": 0.58,
+      "recall": 0.891884,
+      "precision": 0.758196,
+      "f1": 0.819624
+    },
+    {
+      "threshold": 0.59,
+      "recall": 0.889469,
+      "precision": 0.762298,
+      "f1": 0.820988
+    },
+    {
+      "threshold": 0.6,
+      "recall": 0.88783,
+      "precision": 0.765008,
+      "f1": 0.821855
+    },
+    {
+      "threshold": 0.61,
+      "recall": 0.885379,
+      "precision": 0.769041,
+      "f1": 0.82312
+    },
+    {
+      "threshold": 0.62,
+      "recall": 0.882837,
+      "precision": 0.773009,
+      "f1": 0.824281
+    },
+    {
+      "threshold": 0.63,
+      "recall": 0.881064,
+      "precision": 0.775597,
+      "f1": 0.824973
+    },
+    {
+      "threshold": 0.64,
+      "recall": 0.878414,
+      "precision": 0.779474,
+      "f1": 0.825992
+    },
+    {
+      "threshold": 0.65,
+      "recall": 0.876648,
+      "precision": 0.782077,
+      "f1": 0.826666
+    },
+    {
+      "threshold": 0.66,
+      "recall": 0.873873,
+      "precision": 0.785897,
+      "f1": 0.827554
+    },
+    {
+      "threshold": 0.67,
+      "recall": 0.872003,
+      "precision": 0.788424,
+      "f1": 0.82811
+    },
+    {
+      "threshold": 0.68,
+      "recall": 0.869097,
+      "precision": 0.792248,
+      "f1": 0.828895
+    },
+    {
+      "threshold": 0.69,
+      "recall": 0.867099,
+      "precision": 0.794823,
+      "f1": 0.829389
+    },
+    {
+      "threshold": 0.7,
+      "recall": 0.864006,
+      "precision": 0.798626,
+      "f1": 0.830031
+    },
+    {
+      "threshold": 0.71,
+      "recall": 0.860812,
+      "precision": 0.802485,
+      "f1": 0.830626
+    },
+    {
+      "threshold": 0.72,
+      "recall": 0.858545,
+      "precision": 0.805076,
+      "f1": 0.830952
+    },
+    {
+      "threshold": 0.73,
+      "recall": 0.855052,
+      "precision": 0.808976,
+      "f1": 0.831376
+    },
+    {
+      "threshold": 0.74,
+      "recall": 0.852631,
+      "precision": 0.81157,
+      "f1": 0.831594
+    },
+    {
+      "threshold": 0.75,
+      "recall": 0.848894,
+      "precision": 0.815558,
+      "f1": 0.831892
+    },
+    {
+      "threshold": 0.76,
+      "recall": 0.846277,
+      "precision": 0.818214,
+      "f1": 0.832009
+    },
+    {
+      "threshold": 0.77,
+      "recall": 0.8421,
+      "precision": 0.822222,
+      "f1": 0.832042
+    },
+    {
+      "threshold": 0.78,
+      "recall": 0.8392,
+      "precision": 0.824926,
+      "f1": 0.832002
+    },
+    {
+      "threshold": 0.79,
+      "recall": 0.83461,
+      "precision": 0.829074,
+      "f1": 0.831833
+    },
+    {
+      "threshold": 0.8,
+      "recall": 0.831318,
+      "precision": 0.831863,
+      "f1": 0.83159
+    },
+    {
+      "threshold": 0.81,
+      "recall": 0.826031,
+      "precision": 0.836127,
+      "f1": 0.831048
+    },
+    {
+      "threshold": 0.82,
+      "recall": 0.82027,
+      "precision": 0.840576,
+      "f1": 0.830299
+    },
+    {
+      "threshold": 0.83,
+      "recall": 0.816134,
+      "precision": 0.843638,
+      "f1": 0.829658
+    },
+    {
+      "threshold": 0.84,
+      "recall": 0.809277,
+      "precision": 0.84825,
+      "f1": 0.828306
+    },
+    {
+      "threshold": 0.85,
+      "recall": 0.804304,
+      "precision": 0.851452,
+      "f1": 0.827207
+    },
+    {
+      "threshold": 0.86,
+      "recall": 0.796168,
+      "precision": 0.856448,
+      "f1": 0.825208
+    },
+    {
+      "threshold": 0.87,
+      "recall": 0.790107,
+      "precision": 0.859924,
+      "f1": 0.823538
+    },
+    {
+      "threshold": 0.88,
+      "recall": 0.779845,
+      "precision": 0.86537,
+      "f1": 0.820384
+    },
+    {
+      "threshold": 0.89,
+      "recall": 0.772124,
+      "precision": 0.869285,
+      "f1": 0.817829
+    },
+    {
+      "threshold": 0.9,
+      "recall": 0.758674,
+      "precision": 0.875589,
+      "f1": 0.812949
+    },
+    {
+      "threshold": 0.91,
+      "recall": 0.742039,
+      "precision": 0.882543,
+      "f1": 0.806215
+    },
+    {
+      "threshold": 0.92,
+      "recall": 0.728452,
+      "precision": 0.887688,
+      "f1": 0.800225
+    },
+    {
+      "threshold": 0.93,
+      "recall": 0.702156,
+      "precision": 0.896597,
+      "f1": 0.787553
+    },
+    {
+      "threshold": 0.94,
+      "recall": 0.6786,
+      "precision": 0.903519,
+      "f1": 0.775072
+    },
+    {
+      "threshold": 0.95,
+      "recall": 0.623069,
+      "precision": 0.916624,
+      "f1": 0.741863
+    },
+    {
+      "threshold": 0.96,
+      "recall": 0.55115,
+      "precision": 0.928408,
+      "f1": 0.691683
+    },
+    {
+      "threshold": 0.97,
+      "recall": 0.199023,
+      "precision": 0.951353,
+      "f1": 0.329181
+    },
+    {
+      "threshold": 0.98,
+      "recall": 0.0117,
+      "precision": 0.963708,
+      "f1": 0.02312
+    },
+    {
+      "threshold": 0.99,
+      "recall": 7e-06,
+      "precision": 0.972222,
+      "f1": 1.3e-05
+    }
+  ]
+}

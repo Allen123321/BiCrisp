@@ -1,0 +1,9 @@
+benchmark,model,matlab_ods_pct,matlab_ois_pct,matlab_ap_pct,abs_diff_ods_1e-5,abs_diff_ois_1e-5,abs_diff_ap_1e-5
+BSDS500 test,SAM3-JointRes,86.32,87.49,91.72,0.29,1.87,0.02
+BSDS500 test,"BiCrisp (Ours, Seed 1)",87.95,89.31,93.24,3.06,6.84,0.21
+BSDS500 test,"BiCrisp (Ours, Seed 2)",87.91,89.3,93.22,2.14,8.64,0.45
+NYUDv2-RGB test (Zero-Shot),"BiCrisp (Zero-Shot, Seed 1)",76.99,78.8,82.94,0.44,1.03,0.32
+NYUDv2-RGB test (Zero-Shot),"BiCrisp (Zero-Shot, Seed 2)",77.18,78.98,83.12,0.06,3.0,0.51
+NYUDv2-RGB test (In-Domain),SAM3-Dense (Same-Backbone),53.83,55.07,54.24,0.21,0.11,0.23
+NYUDv2-RGB test (In-Domain),"BiCrisp (In-Domain, Seed 1)",83.22,84.29,87.64,0.91,3.81,0.38
+NYUDv2-RGB test (In-Domain),"BiCrisp (In-Domain, Seed 2)",83.21,84.29,87.92,1.69,0.64,0.2

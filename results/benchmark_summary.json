@@ -1,0 +1,219 @@
+{
+  "paper": {
+    "title": "BiCrisp: Bilateral Semantic-Geometric Fusion and Bipartite Label Alignment for Crisp Edge Detection",
+    "authors": [
+      "Jiashu Xu",
+      "Beibei Jing",
+      "Xue Wang",
+      "Zhimin Yuan",
+      "Ning Cheng",
+      "Yihua Lan"
+    ],
+    "repository": "https://github.com/Allen123321/BiCrisp",
+    "release_stage": "Pre-acceptance public results release (source code and pretrained weights will be released upon acceptance)"
+  },
+  "bsds500_test": {
+    "maxDist": 0.0075,
+    "protocol_note": "Single-scale, single deterministic forward pass (M=1), BSDS500 training set only. Two-seed BiCrisp and SAM3-JointRes CEval scores verified under official MATLAB evaluation without thinning.",
+    "models": [
+      {
+        "model": "SAM2-Dense (2-seed)",
+        "ceval_ods": 86.14,
+        "ceval_ois": 87.32,
+        "ceval_ap": 90.47,
+        "seval_ods": 86.74,
+        "seval_ois": 87.99,
+        "seval_ap": 91.63,
+        "delta_raw_minus_hnms_ods_pp": -0.6
+      },
+      {
+        "model": "SAM3-Dense",
+        "ceval_ods": 86.1,
+        "ceval_ois": 87.33,
+        "ceval_ap": 92.01,
+        "seval_ods": 86.63,
+        "seval_ois": 88.22,
+        "seval_ap": 93.69,
+        "delta_raw_minus_hnms_ods_pp": -0.53
+      },
+      {
+        "model": "SAM3-JointRes",
+        "ceval_ods": 86.32,
+        "ceval_ois": 87.49,
+        "ceval_ap": 91.72,
+        "seval_ods": 87.22,
+        "seval_ois": 88.61,
+        "seval_ap": 94.08,
+        "delta_raw_minus_hnms_ods_pp": -0.9
+      },
+      {
+        "model": "BiCrisp (Ours, 2-seed mean)",
+        "ceval_ods": 87.93,
+        "ceval_ois": 89.3,
+        "ceval_ap": 93.23,
+        "seval_ods": 87.31,
+        "seval_ois": 88.94,
+        "seval_ap": 93.7,
+        "delta_raw_minus_hnms_ods_pp": 0.61
+      }
+    ]
+  },
+  "nyudv2_rgb_test": {
+    "maxDist": 0.011,
+    "protocol_note": "Single-scale, RGB only (no depth input), single deterministic forward pass (M=1). Two-seed BiCrisp and SAM3-Dense CEval scores verified under official MATLAB evaluation without thinning.",
+    "in_domain": [
+      {
+        "model": "SAM3-Dense (Same-Backbone, 8 ep)",
+        "ceval_ods": 53.83,
+        "ceval_ois": 55.07,
+        "ceval_ap": 54.24,
+        "seval_ods": 82.53,
+        "seval_ois": 83.79,
+        "seval_ap": 87.44,
+        "delta_raw_minus_hnms_ods_pp": -28.7
+      },
+      {
+        "model": "BiCrisp-FT (BSDS -> NYUD, 4 ep)",
+        "ceval_ods": 82.82,
+        "ceval_ois": 83.94,
+        "ceval_ap": 87.65,
+        "seval_ods": 82.73,
+        "seval_ois": 83.96,
+        "seval_ap": 87.78,
+        "delta_raw_minus_hnms_ods_pp": 0.09
+      },
+      {
+        "model": "BiCrisp (Ours, 2-seed mean, 8 ep)",
+        "ceval_ods": 83.21,
+        "ceval_ois": 84.29,
+        "ceval_ap": 87.78,
+        "seval_ods": 83.06,
+        "seval_ois": 84.24,
+        "seval_ap": 87.88,
+        "delta_raw_minus_hnms_ods_pp": 0.15
+      }
+    ],
+    "zero_shot": [
+      {
+        "model": "SAM2-Dense (Zero-Shot, 2-seed)",
+        "ceval_ods": 72.45,
+        "ceval_ois": 73.95,
+        "ceval_ap": 77.62,
+        "seval_ods": 73.86,
+        "seval_ois": 75.37,
+        "seval_ap": 79.06,
+        "delta_raw_minus_hnms_ods_pp": -1.4
+      },
+      {
+        "model": "BiCrisp (Zero-Shot, 2-seed mean)",
+        "ceval_ods": 77.08,
+        "ceval_ois": 78.89,
+        "ceval_ap": 83.03,
+        "seval_ods": 77.17,
+        "seval_ois": 79.15,
+        "seval_ap": 83.65,
+        "delta_raw_minus_hnms_ods_pp": -0.09
+      }
+    ]
+  },
+  "bsds500_val_physical_diagnostics": {
+    "protocol_note": "Raw outputs evaluated at matched recall R ~ 0.70 across N=2,700 isolated single-edge profiles and 4-6 px parallel contour pairs across 88 validation images.",
+    "models": [
+      {
+        "model": "SAM3-Dense",
+        "width_px": 1.12,
+        "horiz_offset_px": -0.34,
+        "vert_offset_px": 1.19,
+        "sec_peak_pct": 56.96,
+        "ring_px_t005": 0.898,
+        "p_ge_099_pct": 0.0064,
+        "p_lt_001_pct": 48.39,
+        "close_4_6px_resolved_pct": 26.22,
+        "close_4_6px_merged_pct": 0.25
+      },
+      {
+        "model": "SAM3-JointRes",
+        "width_px": 1.163,
+        "horiz_offset_px": -0.26,
+        "vert_offset_px": 0.88,
+        "sec_peak_pct": 48.35,
+        "ring_px_t005": 0.564,
+        "p_ge_099_pct": 0.0086,
+        "p_lt_001_pct": 60.17,
+        "close_4_6px_resolved_pct": 32.15,
+        "close_4_6px_merged_pct": 0.67
+      },
+      {
+        "model": "SAM3-PairLoss",
+        "width_px": 1.181,
+        "horiz_offset_px": -0.15,
+        "vert_offset_px": 0.97,
+        "sec_peak_pct": 87.93,
+        "ring_px_t005": 1.911,
+        "p_ge_099_pct": 0.0101,
+        "p_lt_001_pct": 56.21,
+        "close_4_6px_resolved_pct": 35.46,
+        "close_4_6px_merged_pct": 0.88
+      },
+      {
+        "model": "BiCrisp (w/o Dead-Zone Reg.)",
+        "width_px": 1.05,
+        "horiz_offset_px": 0.59,
+        "vert_offset_px": 0.97,
+        "sec_peak_pct": 4.04,
+        "ring_px_t005": 0.047,
+        "p_ge_099_pct": 0.1814,
+        "p_lt_001_pct": 76.72,
+        "close_4_6px_resolved_pct": 31.59,
+        "close_4_6px_merged_pct": 0.0
+      },
+      {
+        "model": "BiCrisp (Ours, Seed 1)",
+        "width_px": 1.048,
+        "horiz_offset_px": -0.03,
+        "vert_offset_px": 0.61,
+        "sec_peak_pct": 5.05,
+        "ring_px_t005": 0.04,
+        "p_ge_099_pct": 0.0051,
+        "p_lt_001_pct": 76.99,
+        "close_4_6px_resolved_pct": 39.67,
+        "close_4_6px_merged_pct": 0.13
+      },
+      {
+        "model": "BiCrisp (Ours, Seed 2)",
+        "width_px": 1.04,
+        "horiz_offset_px": 0.03,
+        "vert_offset_px": 0.84,
+        "sec_peak_pct": 5.73,
+        "ring_px_t005": 0.05,
+        "p_ge_099_pct": 0.0008,
+        "p_lt_001_pct": 79.52,
+        "close_4_6px_resolved_pct": 36.43,
+        "close_4_6px_merged_pct": 0.04
+      }
+    ]
+  },
+  "efficiency_v100s_32gb": {
+    "input_resolution": "425 x 560 (NYUDv2-RGB)",
+    "models": [
+      {
+        "model": "SAM3-Dense",
+        "total_params_m": 458.75,
+        "trainable_params_m": 4.85,
+        "trainable_pct": 1.06,
+        "peak_vram_gb": 2.38,
+        "forward_latency_ms": 379.2,
+        "post_processing": "HNMS + Thin (required)"
+      },
+      {
+        "model": "BiCrisp (Ours)",
+        "total_params_m": 459.47,
+        "trainable_params_m": 5.56,
+        "trainable_pct": 1.21,
+        "peak_vram_gb": 2.39,
+        "forward_latency_ms": 405.1,
+        "post_processing": "None (raw optimal)"
+      }
+    ]
+  }
+}
